@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard Layout</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-50 text-gray-900">
+    <div class="flex min-h-screen">
+      <aside class="w-64 bg-slate-900 text-white hidden md:block">
+        <div class="p-6">
+          <h1 class="text-xl font-bold">TechGadget Admin</h1>
+        </div>
+        <nav class="mt-6">
+          <a href="#" class="block px-6 py-3 bg-blue-600 text-white font-medium"
+            >Tổng quan</a
+          >
+          <a
+            href="#"
+            class="block px-6 py-3 text-gray-400 hover:text-white hover:bg-slate-800 transition"
+            >Đơn hàng</a
+          >
+          <a
+            href="#"
+            class="block px-6 py-3 text-gray-400 hover:text-white hover:bg-slate-800 transition"
+            >Sản phẩm</a
+          >
+          <a
+            href="#"
+            class="block px-6 py-3 text-gray-400 hover:text-white hover:bg-slate-800 transition"
+            >Khách hàng</a
+          >
+        </nav>
+      </aside>
+
+      <main class="flex-1 p-6 md:p-10">
+        <div class="mb-8">
+          <input
+            type="text"
+            placeholder="Tìm kiếm mã đơn hàng, sản phẩm..."
+            class="w-full max-w-md p-3 rounded-lg border border-gray-200 outline-none focus:border-blue-500"
+          />
+        </div>
+
+        <h2 class="text-2xl font-bold mb-6">Tổng quan hệ thống</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+          <div class="bg-white p-6 rounded-lg shadow">
+            <h3 class="text-lg font-semibold mb-2">Tổng doanh thu</h3>
+            <p class="text-2xl font-bold">125,000,000 VND</p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow">
+            <h3 class="text-lg font-semibold mb-2">Đơn hàng mới</h3>
+            <p class="text-2xl font-bold">342</p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow">
+            <h3 class="text-lg font-semibold mb-2">Kháh hàng truy cập</h3>
+            <p class="text-2xl font-bold">1,204</p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow">
+            <h3 class="text-lg font-semibold mb-2">Tỉ lệ chuyển đổi</h3>
+            <p class="text-2xl font-bold">4,5%</p>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
